@@ -1,0 +1,10 @@
+Potable water typically falls within the following ranges: 
+pH 6.5-8.5, 
+low hardness (60-120 mg/L as CaCO3), 
+TDS below 500 mg/L, 
+chloramines within regulatory limits (typically <4 mg/L), 
+sulfate within regional guidelines (but above 250 mg/L can lead to a laxative effect.), 
+conductivity below 800 μS/cm, 
+minimal organic carbon below 2.0 mg/L (milligrams per liter), 
+trihalomethanes within regulatory limits (usually <80 μg/L), 
+and low turbidity (below 1 NTU).
